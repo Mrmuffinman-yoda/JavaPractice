@@ -1,34 +1,26 @@
 package com.mrmuffinman.fragrance_api;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 
 @Entity
 @Table(name="fragrances")
+@Getter
+@Setter
 public class Fragrance {
 
   private String name;
   private String brand;
   private Double rating;
-  private String PersonalOpinion;
+  private String personalOpinion;
 
   public Fragrance() {}
 
-  public Fragrance(String name, String brand, Double rating, String PersonalOpinion ){
+  public Fragrance(String name, String brand, Double rating, String personalOpinion ){
     this.name = name;
     this.brand = brand;
     this.rating = rating;
-    this.PersonalOpinion = PersonalOpinion;
+    this.personalOpinion = personalOpinion;
   }
-
-  public String getName(){ return name; }
-  public void setName(String name){ this.name = name; }
-
-  public String getBrand(){ return brand; }
-  public void setBrand(String brand){ this.brand = brand; }
-
-  public Double getRating(){ return rating; }
-  public void setRating(Double rating){ this.rating = rating; }
-
-  public String getOpinion(){ return PersonalOpinion; }
-  public void setOpinion(String opinion){ this.PersonalOpinion = opinion; }
 
 }
